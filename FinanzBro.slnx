@@ -1,0 +1,6 @@
+<Solution>
+    <Project Path="FinanzBro.Api\FinanzBro.Api.csproj"/>
+    <Project Path="FinanzBro.Application\FinanzBro.Application.csproj"/>
+    <Project Path="FinanzBro.Core\FinanzBro.Core.csproj"/>
+    <Project Path="FinanzBro.Data\FinanzBro.Data.csproj"/>
+</Solution>
